@@ -1,7 +1,7 @@
 import csv
 import os
 
-# Expected number of columns in the CSV (not strictly enforced, but useful context)
+# Expected number of columns in the CSV 
 COLUMN_AMOUNT = 8
 
 # Raw CSV data storage
